@@ -1,1 +1,96 @@
+# Subscription Churn Prediction
 
+## Project Overview
+This project focuses on predicting customer subscription churn using Machine Learning. The objective is to identify customers who are likely to discontinue their subscriptions by analysing customer-related information and usage patterns.
+
+The project was completed as part of **Task 1 – AI & Machine Learning Internship at EdVyro**.
+
+## Problem Statement
+Customer churn is an important challenge for subscription-based businesses. Identifying customers who may leave helps businesses understand customer behaviour and take steps to improve customer retention.
+
+This project uses historical subscription data to build a classification model that predicts whether a customer is likely to churn.
+
+## Objectives
+- Understand and analyse the subscription dataset.
+- Perform data cleaning and exploratory data analysis (EDA).
+- Handle missing values and prepare features for modelling.
+- Build a Machine Learning classification model.
+- Evaluate model performance using classification metrics.
+- Compare the model against a baseline classifier.
+
+## Dataset
+The project uses a sample subscription churn dataset containing customer information, subscription details and usage-related features.
+
+- Target variable: `churned`
+- `0` – Customer stayed
+- `1` – Customer churned
+
+The dataset is provided as part of the internship project materials.
+
+## Technologies and Libraries
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+## Project Workflow
+1. Data loading and inspection
+2. Exploratory Data Analysis (EDA)
+3. Data cleaning and missing-value handling
+4. Feature selection and preprocessing
+5. Train-test splitting
+6. Logistic Regression model development
+7. Baseline model comparison
+8. Model evaluation and visualisation
+
+## Machine Learning Model
+**Logistic Regression** is used as the primary classification algorithm to predict customer churn.
+
+A Dummy Classifier is also used as a baseline to compare the performance of the trained model.
+
+## Evaluation Metrics
+The model is evaluated using:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+
+Actual evaluation results are available in the project notebook.
+
+## Repository Structure
+```text
+Subscription-Churn-Prediction/
+│
+├── notebooks/
+│   └── Subscription_Churn_Prediction.ipynb
+│
+├── README.md
+│
+└── requirements.txt
+```
+
+## How to Run
+1. Clone or download this repository.
+2. Open the notebook using Google Colab or Jupyter Notebook.
+3. Upload the provided dataset if it is not included in the repository.
+4. Install the required libraries.
+5. Run the notebook cells in sequence.
+
+## Key Learning Outcomes
+- Understanding the Machine Learning workflow.
+- Performing data cleaning and exploratory analysis.
+- Applying preprocessing techniques to numerical and categorical features.
+- Building a classification model using Scikit-learn.
+- Evaluating model performance using appropriate metrics.
+
+## Internship
+**Organisation:** EdVyro  
+**Domain:** Artificial Intelligence & Machine Learning  
+**Project:** Task 1 – Subscription Churn Prediction
+
+---
+*This project was developed for learning and practical application of Machine Learning concepts.*
